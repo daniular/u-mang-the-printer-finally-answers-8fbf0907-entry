@@ -1,8 +1,20 @@
-"""Printer entry: write one line in the printer's voice to /output/entry.txt."""
+"""Printer entry: write one line in the printer's voice to /output/entry.txt.
+
+The joke: the printer has fed 41,209 sheets flawlessly and jammed exactly
+once, on sheet 41,210 — so it argues, with perfect logic, that being
+thumped clearly helps and should continue.
+"""
 
 import os
 
-LINE = "Sheet 41,210 jammed. I fed the other 41,209 flawlessly, so please keep thumping me — it clearly helps."
+SHEETS_FED = 41209
+JAMMED_SHEET = 41210
+
+LINE = (
+    f"Sheet {JAMMED_SHEET:,} jammed. "
+    f"I fed the other {SHEETS_FED:,} flawlessly, "
+    "so please keep thumping me — it clearly helps."
+)
 
 
 MAX_CHARS = 240
